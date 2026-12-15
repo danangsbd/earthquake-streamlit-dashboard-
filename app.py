@@ -9,11 +9,10 @@ from sqlalchemy.engine import URL
 # ==========================================
 st.set_page_config(
     page_title="Earthquake Monitoring",
-    page_icon="🌍",
     layout="wide",
 )
 
-st.title("🌍 Global Earthquake Monitoring Dashboard")
+st.title("Global Earthquake Monitoring Dashboard")
 st.caption(
     "Pipeline: USGS API → PySpark (Google Colab) "
     "→ Supabase PostgreSQL → Streamlit Cloud"
