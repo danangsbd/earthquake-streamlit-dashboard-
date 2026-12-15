@@ -65,7 +65,7 @@ def load_data():
 # ==========================================
 # 4. Refresh Data
 # ==========================================
-if st.button("🔄 Refresh Data from Supabase"):
+if st.button("Refresh Data from Supabase"):
     st.cache_data.clear()
 
 df_clean, df_summary = load_data()
